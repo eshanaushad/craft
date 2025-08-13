@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us - Craft Haven</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <style>
+        h1{
+            font-family: "Sour Gummy", sans-serif;
+        }
+        
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+   <nav class="fixed top-0 w-full z-50 bg-slate-900 border-b border-slate-800">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="https://flowbite.com/" class="flex items-center space-x-2">
+      <h1 class="text-3xl font-semibold text-white">Craft Haven</h1>
+    </a>
+    <button data-collapse-toggle="navbar-default" type="button"
+      class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-white rounded-lg md:hidden hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-slate-600"
+      aria-controls="navbar-default" aria-expanded="false">
+      <span class="sr-only">Open main menu</span>
+      <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+        viewBox="0 0 17 14">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M1 1h15M1 7h15M1 13h15" />
+      </svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul
+        class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-slate-800 rounded-lg bg-slate-800 md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-slate-900">
+        
+        <!-- Home -->
+        <li>
+          <a href="./index.html"
+            class="block py-2 px-3 text-white rounded-sm hover:bg-slate-700 md:hover:bg-transparent md:hover:text-gray-300 md:p-0">Home</a>
+        </li>
+
+        <!-- About -->
+        <li>
+          <a href="./about.html"
+            class="block py-2 px-3 text-white rounded-sm hover:bg-slate-700 md:hover:bg-transparent md:hover:text-gray-300 md:p-0">About</a>
+        </li>
+
+        <!-- Products -->
+        <li>
+          <a href="./products.html"
+            class="block py-2 px-3 text-white rounded-sm hover:bg-slate-700 md:hover:bg-transparent md:hover:text-gray-300 md:p-0">Products</a>
+        </li>
+
+        <!-- Contact -->
+        <li>
+          <a href="./contact.html"
+            class="block py-2 px-3 text-white bg-slate-700 rounded-sm md:bg-transparent md:text-gray-200 md:p-0"
+            aria-current="page">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Contact Section -->
+  <main class="max-w-7xl mx-auto px-6 ">
+    <h1 class="text-4xl font-extrabold mb-12 text-black text-center my-10 pt-12">Connect With Us</h1>
+
+    <div class="grid md:grid-cols-2 gap-12 items-start justify-center">
+
+      <!-- Contact Form -->
+      <form action="#" method="POST" class="bg-white p-8 rounded-lg shadow-md max-w-md w-full mx-auto h-[460px]">
+        <div class="mb-4">
+          <label for="name" class="block mb-2 font-semibold text-gray-700">Name</label>
+          <input type="text" id="name" name="name" required placeholder="Your full name"
+            class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" />
+        </div>
+
+        <div class="mb-4">
+          <label for="email" class="block mb-2 font-semibold text-gray-700">Email</label>
+          <input type="email" id="email" name="email" required placeholder="Your email address"
+            class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" />
+        </div>
+
+        <div class="mb-4">
+          <label for="subject" class="block mb-2 font-semibold text-gray-700">Subject</label>
+          <input type="text" id="subject" name="subject" required placeholder="Subject"
+            class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500" />
+        </div>
+
+        <div class="mb-4">
+          <label for="message" class="block mb-2 font-semibold text-gray-700">Message</label>
+          <textarea id="message" name="message" rows="2" required placeholder="Write your message here..."
+            class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500 resize-none"></textarea>
+        </div>
+
+        <button type="submit"
+          class="w-full bg-gray-600 text-white font-semibold py-2 rounded-md hover:bg-gray-700 transition">
+          Submit
+        </button>
+      </form>
+
+      <!-- Google Map -->
+      <div class="max-w-md w-full mx-auto h-[460px] overflow-hidden rounded-lg shadow-md">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.086508463421!2d-122.42104868468166!3d37.774929279759754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c5c6c7851%3A0x4d1e3df5d17e5961!2sSan%20Francisco%20City%20Hall!5e0!3m2!1sen!2sus!4v1687765309257!5m2!1sen!2sus"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-100 py-8 mt-16">
+    <div class="max-w-7xl mx-auto px-6 text-center text-sm text-gray-400">
+      © 2025 Craft Haven. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
+
+

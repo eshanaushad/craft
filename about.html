@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us - Craft Haven</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+        h1{
+            font-family: "Sour Gummy", sans-serif;
+        }
+        
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <nav class="fixed top-0 w-full z-50 bg-slate-900 border-b border-slate-800">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="https://flowbite.com/" class="flex items-center space-x-2">
+      <h1 class="text-3xl font-semibold text-white">Craft Haven</h1>
+    </a>
+    <button data-collapse-toggle="navbar-default" type="button"
+      class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-white rounded-lg md:hidden hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-slate-600"
+      aria-controls="navbar-default" aria-expanded="false">
+      <span class="sr-only">Open main menu</span>
+      <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+        viewBox="0 0 17 14">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M1 1h15M1 7h15M1 13h15" />
+      </svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul
+        class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-slate-800 rounded-lg bg-slate-800 md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-slate-900">
+        
+        <!-- Home -->
+        <li>
+          <a href="./index.html"
+            class="block py-2 px-3 text-white rounded-sm hover:bg-slate-700 md:hover:bg-transparent md:hover:text-gray-300 md:p-0">Home</a>
+        </li>
+
+        <!-- About -->
+        <li>
+          <a href="./about.html"
+            class="block py-2 px-3 text-white bg-slate-700 rounded-sm md:bg-transparent md:text-gray-200 md:p-0"
+            aria-current="page">About</a>
+        </li>
+
+        <!-- Products -->
+        <li>
+          <a href="./products.html"
+            class="block py-2 px-3 text-white rounded-sm hover:bg-slate-700 md:hover:bg-transparent md:hover:text-gray-300 md:p-0">Products</a>
+        </li>
+
+        <!-- Contact -->
+        <li>
+          <a href="./contact.html"
+            class="block py-2 px-3 text-white rounded-sm hover:bg-slate-700 md:hover:bg-transparent md:hover:text-gray-300 md:p-0">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Banner Section -->
+  <section 
+    class="relative h-64 md:h-96 bg-cover bg-center flex items-center justify-center" 
+    style="background-image: url('./images/about.jpg');"
+  >
+    <div class="bg-black/30 bg-opacity-50 w-full h-full absolute top-0 left-0"></div>
+    <h1 class="relative text-black text-4xl md:text-6xl font-extrabold z-10 text-center px-4">
+      Get to Know Us
+    </h1>
+  </section>
+
+  <main class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      
+      <!-- Text content -->
+      <div>
+        <p class="mb-6 text-lg leading-relaxed">
+          At <strong>Craft Haven</strong>, we believe in the magic of handmade creations. Our mission is to bring beautiful, unique crafts from talented artisans straight to your home. Each product is thoughtfully crafted with love, tradition, and a modern touch to enrich your living spaces.
+        </p>
+        <p class="mb-6 text-lg leading-relaxed">
+          Founded in 2020, Craft Haven is dedicated to supporting local artists and preserving traditional craft techniques. Whether you're looking for decor, accessories, or art, we offer a curated collection that reflects quality, creativity, and sustainability.
+        </p>
+        <p class="mb-6 text-lg leading-relaxed">
+          Thank you for being part of our journey. Together, we celebrate craftsmanship, culture, and community.
+        </p>
+      </div>
+
+      <!-- Embedded Video -->
+      <div class="rounded-lg overflow-hidden shadow-lg">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/ikzX3f8fUIs?si=-_R5h5eMnhZItVZi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="bg-gray-900 text-gray-100 py-8 mt-16">
+    <div class="max-w-7xl mx-auto px-6 text-center text-sm text-gray-400">
+      © 2025 Craft Haven. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
